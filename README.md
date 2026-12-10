@@ -2,10 +2,6 @@
 
 A gesture-controlled drawing assistant. Webcam + MediaPipe hand tracking lets your hand control the mouse to draw on your screen (e.g., in MS Paint, skribbl.io). A local website (FastAPI + WebSocket) gives you live status, settings, a gesture guide, and a virtual background option.
 
-> [!NOTE]
-> **Recording & Replaying Features Excluded**
-> The logic for recording and replaying drawing strokes has been intentionally excluded from this open-source repository. This repository demonstrates the core spatial tracking and "Preview Mode" drawing capabilities!
-
 **Windows only** (uses `ctypes.windll.user32` for mouse control and screen dimensions).
 
 ## Setup
